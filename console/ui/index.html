@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>番剧控制台 · AC02</title>
+  <link rel="icon" href="icon.ico">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="discover.css">
+  <script defer src="kit.js"></script>
+  <script defer src="library.js"></script>
+  <script defer src="discover.js"></script>
+  <script defer src="operations.js"></script>
+  <script defer src="verify.js"></script>
+  <script defer src="shell.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <div id="frame">
+    <aside id="rail" aria-label="侧栏"></aside>
+    <div id="surface">
+      <header id="top"></header>
+      <div id="notice" role="status"></div>
+      <main id="main" tabindex="-1"><div class="waiting" role="status">正在读取本地书架…</div></main>
+    </div>
+  </div>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <dialog id="confirm" aria-labelledby="decision-title"></dialog>
+  <div id="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript>请启用 WebView2 的 JavaScript 支持。</noscript>
+</body>
+</html>

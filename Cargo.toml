@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = ["crates/domain", "crates/preview", "crates/storage", "crates/application", "crates/file-lab"]
+
+[workspace.package]
+version = "0.2.0-dev.14"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+
+[workspace.dependencies]
+anime-domain = { path = "crates/domain" }
+anime-storage = { path = "crates/storage" }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+fancy-regex = "0.16"
+http = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+
+[profile.release]
+strip = true
+
+[profile.dev]
+debug = 0

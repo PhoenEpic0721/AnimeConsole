@@ -1,0 +1,24 @@
+{
+  "requests": [
+    {
+      "showId": "north", "context": {"season": 1, "romajiTitle": "Clouds"},
+      "candidates": [
+        {"sourceId": "n", "name": "云间 [01v2].mkv", "fileId": "demo-n"},
+        {"sourceId": "p", "name": "云间 [03].mkv", "fileId": "demo-p"},
+        {"sourceId": "q", "name": "Clouds S01E03.mkv", "fileId": "demo-p"}
+      ],
+      "current": [{"season": 1, "number": 1, "stableKey": "n-old", "version": 1}],
+      "nfoObservations": [{
+        "showId": "north", "season": 1, "number": 1, "stableKey": "n|云间 [01v2].mkv",
+        "seriesNfoExists": true, "seriesNfoConflict": false,
+        "episodeNfoExists": true, "episodeNfoConflict": true
+      }]
+    },
+    {
+      "showId": "south", "context": {"season": 1, "romajiTitle": "Clouds"},
+      "candidates": [{"sourceId": "s", "name": "云间 [01v2].mkv", "fileId": "demo-s"}],
+      "current": [{"season": 1, "number": 1, "stableKey": "s-old", "version": 3}],
+      "nfoObservations": []
+    }
+  ]
+}

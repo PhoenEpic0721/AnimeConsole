@@ -1,0 +1,15 @@
+{
+  "productName": "AnimeConsole AC02",
+  "version": "0.2.0",
+  "identifier": "local.animeconsole.ac02",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "capabilities": []
+    }
+  },
+  "bundle": { "active": false, "icon": ["../desktop/icons/icon.ico"] }
+}

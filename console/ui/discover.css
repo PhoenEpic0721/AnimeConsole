@@ -1,0 +1,83 @@
+/* Discovery shares the shelf palette. Reserve the artwork before IPC returns. */
+.discovery-hero{padding:clamp(20px,2.2vw,34px)}
+.discover-body{max-width:min(560px,68%)}
+.discover-body h1{margin-bottom:15px}
+.catalog-heading{margin:22px 0 13px}
+.catalog-heading h2{min-width:0;flex-wrap:wrap}
+.catalog-heading small{min-width:0;max-width:100%;color:#b7cbe5}
+#catalog .screen-reader{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.week{margin:12px 0 21px;gap:7px}
+.week button{padding:10px 2px;border-radius:10px}
+.week button[aria-pressed=true]{color:var(--deep);background:var(--brand);border-color:var(--brand);font-weight:650}
+.week small{margin-top:2px}
+.discovery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr));gap:23px clamp(12px,1.32vw,23px)}
+.discovery-grid+.hint{margin-top:25px}
+.discovery-grid .candidate{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
+  gap:10px;flex-wrap:nowrap;min-width:0;padding:0;border:none;background:none;text-align:left}
+.discovery-grid .candidate:hover{background:none}
+.candidate-body{display:grid;gap:4px;justify-items:start;padding:0 1px}
+.candidate-body strong{font-size:15px;line-height:1.5;transition:color .16s}
+.candidate-body small{color:var(--sub);line-height:1.5}
+.discovery-poster{--tint:#416c7e;position:relative;isolation:isolate;display:block;overflow:hidden;flex-shrink:0;
+  width:100%;aspect-ratio:5/7;border-radius:12px;box-shadow:0 4px 14px #03071638;
+  background:linear-gradient(145deg,var(--tint),#142338);transition:box-shadow .2s ease}
+.discovery-poster[data-palette="1"]{--tint:#515b93}
+.discovery-poster[data-palette="2"]{--tint:#784a63}
+.discovery-poster[data-palette="3"]{--tint:#43695f}
+.discovery-poster[data-palette="4"]{--tint:#85574c}
+.poster-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;
+  padding:12%;background:radial-gradient(circle at 96% 30%,#edfaff16 0 25%,transparent 25.5%)}
+.poster-placeholder b{writing-mode:vertical-rl;letter-spacing:.12em;font-size:clamp(16px,1.3vw,22px);line-height:1.35;color:#fff;max-height:78%;overflow:hidden}
+.poster-placeholder span{display:flex;align-items:center;gap:6px;font-size:11px;color:#e3effe}
+.discovery-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;
+  opacity:0;z-index:1;transition:opacity .22s ease-out,transform .28s ease-out}
+.discovery-poster img.ready{opacity:1}
+.discovery-poster img:not([data-load="error"])+.poster-placeholder span{visibility:hidden}
+.discovery-poster img.ready+.poster-placeholder{visibility:hidden}
+.discovery-poster::after{position:absolute;inset:0;content:'';z-index:2;border-radius:inherit;border:1px solid #e3effe24;pointer-events:none}
+.discovery-grid button:is(:focus-visible,:hover) .discovery-poster{box-shadow:0 0 0 2px var(--brand),0 7px 20px #03071660}
+.discovery-grid button:is(:focus-visible,:hover) strong{color:var(--brand)}
+.discovery-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.discovery-sources .discovery-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+.discovery-sources .candidate{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:center;gap:15px;
+  background:var(--card);border:1px solid var(--line);padding:10px 14px 10px 10px}
+.discovery-sources .candidate:hover{background:var(--high);border-color:#436176}
+.discovery-sources .discovery-poster{border-radius:8px}
+.discovery-sources .poster-placeholder span{display:none}
+.discovery-sources .section-head,.catalog-results .section-head{margin:0 0 10px}
+.catalog-results h3 small{margin-left:4px}
+.priority-results{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start;gap:20px}
+.priority-results .discovery-sources{grid-template-columns:minmax(0,1fr)}
+.priority-results .resource-list{margin:0}
+.match-details{display:grid;grid-template-columns:clamp(100px,25%,160px) minmax(0,1fr);gap:20px;align-items:start}
+.match-details h3{margin-top:14px}
+.match-details .dialog-foot{flex-wrap:wrap}
+.match-details .overview{margin-top:6px}
+@media (prefers-reduced-motion:no-preference){
+  .discovery-grid button:hover img.ready{transform:scale(1.035)}
+  .discovery-grid,.match-details{animation:show-posters .18s ease-out}
+  @keyframes show-posters{from{opacity:.45;transform:translateY(4px)}}
+}
+@media (min-width:1450px){.calendar-list{grid-template-columns:repeat(auto-fill,minmax(167px,1fr))}}
+@media (max-width:845px){
+  .discovery-sources,.priority-results{grid-template-columns:minmax(0,1fr)}
+  .calendar-list{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+  .discover-body{max-width:84%}
+}
+@media (max-width:540px){
+  .discover-body{max-width:100%}
+  .discovery-hero{padding:15px}
+  .calendar-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 11px}
+  .week{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+  .week button{font-size:12px}
+  .candidate-body strong{font-size:14px}
+  .match-details{grid-template-columns:minmax(0,1fr);gap:12px}
+  .match-poster{width:min(112px,52%);justify-self:center}
+}
+@media (max-height:580px){
+  .discovery-hero{padding:14px}
+  .discover-body h1{margin-bottom:8px}
+  .week{margin:10px 0 15px}.week button{padding-block:6px}
+  .catalog-heading{margin:12px 0}
+}
+@media (forced-colors:active){.week button[aria-pressed=true]{outline:2px solid Highlight}}

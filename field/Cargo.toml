@@ -1,0 +1,36 @@
+[package]
+name = "anime-field"
+version = "0.2.0"
+edition = "2024"
+publish = false
+
+[workspace]
+resolver = "3"
+
+[features]
+nfo-lab = []
+production = ["dep:regex", "dep:base64"]
+
+[[bin]]
+name = "anime-service"
+path = "src/bin/anime-service.rs"
+required-features = ["production"]
+
+[[example]]
+name = "ac02-nfo-lab"
+required-features = ["nfo-lab"]
+
+[dependencies]
+regex = { version = "1", optional = true }
+base64 = { version = "0.23", optional = true }
+anime-storage = { path = "../crates/storage" }
+anime-domain = { path = "../crates/domain" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+quick-xml = "0.42.0"
+windows-sys = { version = "0.61.2", features = ["Win32_Networking_WinHttp", "Win32_Globalization", "Win32_Security", "Win32_Security_Credentials", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Threading"] }
+
+[profile.release]
+strip = true

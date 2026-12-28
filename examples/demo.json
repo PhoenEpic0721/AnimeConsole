@@ -1,0 +1,19 @@
+{
+  "showId": "demo-01",
+  "context": {"romajiTitle": "Hoshi no Minato", "season": 2, "cumulativeStart": 49},
+  "candidates": [
+    {"sourceId":"a", "name":"[星港] Hoshi no Minato [05(53)][CHS].mkv"},
+    {"sourceId":"b", "name":"[星港] Hoshi no Minato [05(53)v2][CHS].mkv"},
+    {"sourceId":"c", "name":"[潮声] Hoshi no Minato [54][1080p].mp4"},
+    {"sourceId":"d", "name":"[潮声] Hoshi no Minato [55v2].mkv"},
+    {"sourceId":"e", "name":"[潮声] Hoshi no Minato [56].mkv", "progress":0.82},
+    {"sourceId":"f", "name":"[星港] Hoshi no Minato - 12.5.mkv"},
+    {"sourceId":"g", "name":"[星港] Hoshi no Minato [01-12Fin].mkv"},
+    {"sourceId":"h", "name":"Hoshi no Minato S02E03.nfo"},
+    {"sourceId":"i", "name":"Hoshi no Minato S03E02.mkv"}
+  ],
+  "current":[
+    {"season":2, "number":5, "stableKey":"old05", "version":1},
+    {"season":2, "number":7, "stableKey":"old07", "version":3, "targetName":"[潮声] Hoshi no Minato S02E07.mkv"}
+  ]
+}

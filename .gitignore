@@ -1,0 +1,37 @@
+# Rust and generated Tauri assets
+target/
+/console/gen/
+/console/ui/prints/
+/console/ui/icon.ico
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Machine state and local build outputs
+.local/
+/out/
+/receipts/
+/data/
+/recovery/
+/staging/
+/versions/
+/cache/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.exe
+*.dll
+*.lnk
+*.zip
+*.pfx
+*.pem
+*.key
+.env*
+*.env
+production.json
+binding.json
+credentials.json
+settings.local.json
+.DS_Store
+Thumbs.db

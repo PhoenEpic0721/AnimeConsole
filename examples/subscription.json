@@ -1,0 +1,20 @@
+{
+  "intent": {
+    "showId": "demo-01", "folder": "星港", "romajiTitle": "Hoshi no Minato",
+    "season": 2, "cumulativeStart": 49, "subPref": "jianti_neiqian",
+    "spec": {"resolution": "1080", "container": "mkv"},
+    "feedUrl": "https://feed.example.invalid/stars", "downloadRoot": "X:/Demo",
+    "includeTerms": ["星港", "Hoshi no Minato"], "extraExclude": ["预告"], "enabled": true
+  },
+  "snapshotStatus": "current", "snapshotComplete": true, "snapshotFresh": true, "snapshotAgeSeconds": 30,
+  "snapshotFeedUrl": "https://feed.example.invalid/stars",
+  "existingRules": [], "ownedEpisodes": [5],
+  "items": [
+    {"guid":"a", "title":"[组] 星港 S02 [05(53)][1080p][CHS][MKV]"},
+    {"guid":"b", "title":"[组] 星港 S02 [05(53)v2][1080p][CHS][MKV]"},
+    {"guid":"c", "title":"[组] 星港 S02 [54][1080p][CHS][MKV]"},
+    {"guid":"d", "title":"[组] 星港 S02 [55][720p][CHS][MKV]"},
+    {"guid":"e", "title":"[组] 星港 S03 [01][1080p][CHS][MKV]"},
+    {"guid":"f", "title":"[组] 星港 S02 [56][CHS][MKV]"}
+  ]
+}
